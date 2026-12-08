@@ -2,10 +2,15 @@
 
 ## [Unreleased]
 
+
 ### Added
 - Added `build.rs` to check if memory.x changed
 
+### Changed
+- `pio::bank::BankInterruptsIter::next`: increase performance by extracting irq index via Rust built-ins.
+
 ### Fixed
+- Fixed an elided lifetime warning in spi.rs
 - PllaClock was not setting the freq. correctly.
 
 ## [v0.4.6] 2025-03-31
