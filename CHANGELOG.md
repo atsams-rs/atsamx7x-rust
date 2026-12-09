@@ -11,6 +11,7 @@
 
 ### Fixed
 - Fixed an elided lifetime warning in spi.rs
+- `PllaClock` was not setting the freq. correctly.
 
 ## [v0.4.6] 2025-03-31
 
