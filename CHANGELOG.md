@@ -5,6 +5,7 @@
 
 ### Added
 - Added `build.rs` to check if memory.x changed
+- Add CMP interrupt Event
 
 ### Changed
 - `pio::bank::BankInterruptsIter::next`: increase performance by extracting irq index via Rust built-ins.
